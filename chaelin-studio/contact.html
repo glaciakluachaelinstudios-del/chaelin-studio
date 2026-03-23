@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Chaelin Studio</title>
+    <meta name="description" content="Get in touch with Chaelin Studio. We work with a limited number of authors at any one time to ensure every campaign receives our full attention.">
+    
+    <meta property="og:title" content="Contact — Chaelin Studio">
+    <meta property="og:description" content="Your readers are already out there. Let's reach them.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://chaelinstudios.com/contact.html">
+    
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="page-transition">
+        <div class="transition-logo">Chaelin.</div>
+    </div>
+    
+    <div class="cursor-dot"></div>
+    <div class="cursor-glow"></div>
+
+    <nav>
+        <a href="index.html" class="logo">Chaelin<span>.</span></a>
+        <ul class="nav-links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="process.html">Our Process</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+            <li><a href="blog.html">Blog</a></li>
+        </ul>
+        <div class="magnetic-btn-wrap">
+            <a href="contact.html" class="btn-primary"><span>Book a Call</span></a>
+        </div>
+    </nav>
+
+    <section style="padding-top: 15rem;">
+        <div class="container grid-2" style="align-items: start;">
+            <div>
+                <p class="section-eyebrow"><span></span>Ready to begin</p>
+                <h1 class="section-title">Your readers are already out there. <em>Let's reach them.</em></h1>
+                <p class="about-body" style="margin-top: 2rem;">We work with a limited number of authors at any one time to ensure every campaign receives our full attention. If you are ready to take your book seriously — and work with a team that will too — let's talk.</p>
+                
+                <div style="margin-top: 4rem; padding-top: 3rem; border-top: 1px solid rgba(196,163,90,0.15);">
+                    <div style="margin-bottom: 2rem;">
+                        <h4 style="font-family: var(--sans); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.5rem;">Email</h4>
+                        <a href="mailto:glaciaklua@chaelinstudios.com" style="color: var(--cream); font-size: 1.1rem; text-decoration: none;">glaciaklua@chaelinstudios.com</a>
+                    </div>
+                    <div style="margin-bottom: 2rem;">
+                        <h4 style="font-family: var(--sans); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.5rem;">Phone</h4>
+                        <a href="tel:+447916688760" style="color: var(--cream); font-size: 1.1rem; text-decoration: none;">+44 7916 688760</a>
+                    </div>
+                    <div>
+                        <h4 style="font-family: var(--sans); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.5rem;">Location</h4>
+                        <span style="color: var(--cream); font-size: 1.1rem;">London, United Kingdom</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="background: rgba(196,163,90,0.03); border: 1px solid rgba(196,163,90,0.1); padding: 4rem 3rem;">
+                <!-- HTML Form connected to formsubmit -->
+                <form class="contact-form" action="https://formsubmit.co/glaciaklua@chaelinstudios.com" method="POST">
+                    <!-- Form Submit technical fields -->
+                    <input type="hidden" name="_subject" value="New Book Enquiry from Chaelin Studio">
+                    <input type="hidden" name="_captcha" value="false">
+                    <!-- Replace with live URL later if needed -->
+                    <input type="hidden" name="_next" value="https://chaelinstudios.com/contact.html">
+                    
+                    <div class="form-group full">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Jane Doe">
+                    </div>
+                    
+                    <div class="form-group full">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="jane@example.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="book-title">Book Title (or working title)</label>
+                        <input type="text" id="book-title" name="book_title" placeholder="The Silent Echo">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="genre">Genre</label>
+                        <input type="text" id="genre" name="genre" placeholder="e.g. Literary Fiction">
+                    </div>
+                    
+                    <div class="form-group full">
+                        <label for="message">Tell us about your project</label>
+                        <textarea id="message" name="message" required placeholder="Where are you in the publishing journey?"></textarea>
+                    </div>
+                    
+                    <div class="form-group full magnetic-btn-wrap" style="align-items: flex-start; margin-top: 1rem;">
+                        <button type="submit" class="btn-primary" style="border: none;"><span>Submit Inquiry</span></button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">Chaelin<span>.</span> Studio</div>
+        <ul class="footer-links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="process.html">Process</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div style="text-align: right;">
+            <a href="mailto:glaciaklua@chaelinstudios.com" style="color: var(--gold); display: block; text-decoration: none; font-size: 0.9rem; margin-bottom: 0.5rem;">glaciaklua@chaelinstudios.com</a>
+            <p style="font-size: 0.72rem; color: var(--ink-light); letter-spacing: 0.04em;">© 2026 Chaelin Studio · London</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
